@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "brand": "Dell",
+    "model": "XPS 15",
+    "price": 1899.00,
+    "image": "/images/laptop-1.jpg",
+    "description": "Potenza e design si uniscono nel Dell XPS 15. Con il suo display InfinityEdge mozzafiato e le prestazioni di altissimo livello, è la scelta ideale per professionisti e creativi.",
+    "specs": {
+      "cpu": "Intel Core i7-12700H",
+      "ram": "16GB DDR5",
+      "storage": "512GB NVMe SSD",
+      "display": "15.6\" FHD+ (1920 x 1200)"
+    }
+  },
+  {
+    "id": 2,
+    "brand": "Apple",
+    "model": "MacBook Air M2",
+    "price": 1349.00,
+    "image": "/images/laptop-2.jpg",
+    "description": "Il nuovo MacBook Air, riprogettato intorno al rivoluzionario chip M2. Incredibilmente sottile, veloce ed efficiente, con un design silenzioso e senza ventola.",
+    "specs": {
+      "cpu": "Apple M2 Chip",
+      "ram": "8GB Memoria Unificata",
+      "storage": "256GB SSD",
+      "display": "13.6\" Liquid Retina"
+    }
+  },
+  {
+    "id": 3,
+    "brand": "Lenovo",
+    "model": "ThinkPad X1 Carbon",
+    "price": 1650.50,
+    "image": "/images/laptop-3.jpg",
+    "description": "Leggero come una piuma, resistente come una roccia. Il ThinkPad X1 Carbon è il compagno di viaggio perfetto per chi non accetta compromessi su prestazioni e portabilità.",
+    "specs": {
+      "cpu": "Intel Core i5-1240P",
+      "ram": "16GB LPDDR5",
+      "storage": "1TB NVMe SSD",
+      "display": "14\" WUXGA (1920x1200) IPS"
+    }
+  }
+]
