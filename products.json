@@ -40,5 +40,63 @@
       "storage": "1TB NVMe SSD",
       "display": "14\" WUXGA (1920x1200) IPS"
     }
+  },
+  {
+    "id": 4,
+    "brand": "HP",
+    "model": "Spectre x360 14",
+    "price": 1549.99,
+    "image": "/images/laptop-4.jpg",
+    "description": "Un convertibile premium che combina un design elegante con prestazioni potenti. Il display OLED e la cerniera a 360 gradi offrono una versatilità senza pari.",
+    "specs": {
+      "cpu": "Intel Core i7-1355U",
+      "ram": "16GB LPDDR4x",
+      "storage": "1TB NVMe SSD",
+      "display": "13.5\" 3K2K (3000 x 2000) OLED"
+    }
+  },
+  {
+    "id": 5,
+    "brand": "Razer",
+    "model": "Blade 15",
+    "price": 2499.00,
+    "image": "/images/laptop-5.jpg",
+    "description": "Il laptop da gaming per eccellenza. Sottile, potente e con un display ad alto refresh rate per un'esperienza di gioco fluida e immersiva.",
+    "specs": {
+      "cpu": "Intel Core i9-13900H",
+      "ram": "32GB DDR5",
+      "storage": "1TB NVMe SSD",
+      "gpu": "NVIDIA GeForce RTX 4070",
+      "display": "15.6\" QHD (2560 x 1440) 240Hz"
+    }
+  },
+  {
+    "id": 6,
+    "brand": "Microsoft",
+    "model": "Surface Laptop 5",
+    "price": 1199.00,
+    "image": "/images/laptop-6.jpg",
+    "description": "Stile, prestazioni e una batteria che dura tutto il giorno. Il Surface Laptop 5 è perfetto per la produttività in movimento, con il suo touchscreen PixelSense e una tastiera eccezionale.",
+    "specs": {
+      "cpu": "Intel Core i5-1235U",
+      "ram": "8GB LPDDR5x",
+      "storage": "512GB SSD",
+      "display": "13.5\" PixelSense (2256 x 1504)"
+    }
+  },
+  {
+    "id": 7,
+    "brand": "Asus",
+    "model": "ROG Zephyrus G14",
+    "price": 1799.00,
+    "image": "/images/laptop-7.jpg",
+    "description": "Un portatile da gaming compatto e potente che non scende a compromessi. Dotato di processori AMD Ryzen e grafica NVIDIA, è pronto per qualsiasi sfida.",
+    "specs": {
+      "cpu": "AMD Ryzen 9 7940HS",
+      "ram": "16GB DDR5",
+      "storage": "1TB NVMe SSD",
+      "gpu": "NVIDIA GeForce RTX 4060",
+      "display": "14\" QHD+ (2560 x 1600) 165Hz"
+    }
   }
 ]
